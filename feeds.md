@@ -1,6 +1,6 @@
 # RSS 新内容汇总
 
-更新时间：2026-12-04 12:37 UTC · 收录最近 7 天 · 64 条
+更新时间：2026-12-05 05:44 UTC · 收录最近 7 天 · 63 条
 
 > 这是 RSS 发现清单。发布日期来自订阅源；摘要可能不完整，阅读时请打开原始链接核实。
 
@@ -12,115 +12,115 @@
 | mywifequitherjob.com | 4 | 正常 |
 | www.ezindie.com | 1 | 正常 |
 | hnrss.org | 20 | 正常 |
-| www.producthunt.com | 40 | 正常 |
+| www.producthunt.com | 39 | 正常 |
 | Reddit communities | 0 | 读取失败：HTTP Error 404: Not Found |
 
 ## 最新内容
 
-### [Show HN: Hype or slop – hourly AI news](https://hypeorslop.com/)
-**来源：** hnrss.org · **发布时间：** 2026-12-04 11:57 UTC
+### [Show HN: Lord of the Maps](https://alanvillalobos.github.io/lord-of-the-maps/)
+**来源：** hnrss.org · **发布时间：** 2026-12-05 04:40 UTC
 
-Article URL: https://hypeorslop.com/ Comments URL: https://news.ycombinator.com/item?id=50759629 Points: 1 # Comments: 0
+I’ve always wanted to delve into stylizing maps, but never really made the time to learn. So, for the last couple evenings (possibly prompted by watching season 3 of Rings of Power), I Claude-coded my way through a tool I’ve always wanted: A way to imagine your local surroundings as part of Tolkien’s universe. I did a quick search to see if someone had…
 
-### [Show HN: I was getting rusty in Python so made a typing game](https://gymtype.dev/)
-**来源：** hnrss.org · **发布时间：** 2026-12-04 11:51 UTC
+### [Show HN: Rust Commander](https://github.com/hbbio/rc)
+**来源：** hnrss.org · **发布时间：** 2026-12-05 03:50 UTC
 
-In the age of LLMs i still like python. i wanted to recreate the same feeling of going to the gym and moving weights , but for python coding. Comments URL: https://news.ycombinator.com/item?id=50759577 Points: 2 # Comments: 1
+Article URL: https://github.com/hbbio/rc Comments URL: https://news.ycombinator.com/item?id=50770044 Points: 3 # Comments: 0
 
-### [Show HN: 1-second WASM phone benchmark (2k runs: Apple 1-core, Android multi](https://cardmark.net/)
-**来源：** hnrss.org · **发布时间：** 2026-12-04 11:45 UTC
+### [Show HN: Genas – Dated, Base-anchored records of public A2A agent cards](https://genas.io/)
+**来源：** hnrss.org · **发布时间：** 2026-12-05 03:43 UTC
 
-Article URL: https://cardmark.net/ Comments URL: https://news.ycombinator.com/item?id=50759524 Points: 1 # Comments: 0
+Article URL: https://genas.io/ Comments URL: https://news.ycombinator.com/item?id=50770005 Points: 1 # Comments: 0
 
-### [Show HN: Im Not the CEO of Uplumo.com](https://uplumo.com/)
-**来源：** hnrss.org · **发布时间：** 2026-12-04 11:44 UTC
+### [Show HN: Singapore ACRA (2.13M entities) and GST API, MCP server, CSV checker](https://oxaide.com/developers)
+**来源：** hnrss.org · **发布时间：** 2026-12-05 03:16 UTC
 
-I dont know how stupid is search engine withoute verifying the details of actual records search engine assume that i m the ceo / founder of uplumo.com LOL i m posting this Beacouse i want to clarify this and the real person of uplumo founder and ceo is James dmello thanks Comments URL: https://news.ycombinator.com/item?id=50759513 Points: 1 # Comments: 0
+Article URL: https://oxaide.com/developers Comments URL: https://news.ycombinator.com/item?id=50769847 Points: 2 # Comments: 0
 
-### [Show HN: FileLens Check – see what a photo or file hides, nothing is uploaded](https://andybuki.github.io/filelens-check/)
-**来源：** hnrss.org · **发布时间：** 2026-12-04 11:37 UTC
+### [Show HN: KiwiBasil – MangoMint Data Export](https://chromewebstore.google.com/detail/kiwibasil-mangomint-data/kikibklpcknkalleefmpbonbiibbghfa)
+**来源：** hnrss.org · **发布时间：** 2026-12-05 03:13 UTC
 
-Article URL: https://andybuki.github.io/filelens-check/ Comments URL: https://news.ycombinator.com/item?id=50759456 Points: 1 # Comments: 0
+MangoMint is a booking/scheduling SaaS for salons and spas. It's got a great customer-facing UX but the internal reporting is... lacking. Data exports are limited, cumbersome, highly opinionated, gappy, and sometimes flat-out wrong. Ironically, the easiest way to receive a full data export from Mangomint has been to cancel the subscription. (Until now!)…
 
-### [Show HN: ExperimentEML – 256-bit interval and Lean verifier and math-to-hardware](https://github.com/kartar-sachmeet/ExperimentEML)
-**来源：** hnrss.org · **发布时间：** 2026-12-04 11:32 UTC
+### [Show HN: Hypothesis-Driven Autoresearch for DL Research](https://github.com/JonnaMat/magic-machine)
+**来源：** hnrss.org · **发布时间：** 2026-12-05 02:55 UTC
 
-Article URL: https://github.com/kartar-sachmeet/ExperimentEML Comments URL: https://news.ycombinator.com/item?id=50759418 Points: 2 # Comments: 0
+Article URL: https://github.com/JonnaMat/magic-machine Comments URL: https://news.ycombinator.com/item?id=50769712 Points: 1 # Comments: 0
 
-### [Show HN: Taskusanakirja – fastest Finnish to English dictionary](https://taskusanakirja.com/)
-**来源：** hnrss.org · **发布时间：** 2026-12-04 11:23 UTC
+### [Show HN: Ferrow – a local-first Markdown vault with reversible AI agents](https://ferrow.ai/)
+**来源：** hnrss.org · **发布时间：** 2026-12-05 02:36 UTC
 
-Article URL: https://taskusanakirja.com/ Comments URL: https://news.ycombinator.com/item?id=50759349 Points: 2 # Comments: 0
+Article URL: https://ferrow.ai/ Comments URL: https://news.ycombinator.com/item?id=50769593 Points: 1 # Comments: 0
 
-### [Show HN: PlugVet, A to D grades for 16,000 MCP servers and AI plugins](https://plugvet.com/)
-**来源：** hnrss.org · **发布时间：** 2026-12-04 11:22 UTC
+### [Show HN: Claude Wrapped 2026](https://claude.ai/artifact/HhycTJBv68VtudDyMd3acJ)
+**来源：** hnrss.org · **发布时间：** 2026-12-05 01:39 UTC
 
-A to D grades for MCP servers. Feedback welcome. Comments URL: https://news.ycombinator.com/item?id=50759339 Points: 2 # Comments: 1
+Article URL: https://claude.ai/artifact/HhycTJBv68VtudDyMd3acJ Comments URL: https://news.ycombinator.com/item?id=50769254 Points: 2 # Comments: 0
 
-### [Show HN: Padar.ai – A multiplayer workspace for agentic product development](https://www.padar.ai/)
-**来源：** hnrss.org · **发布时间：** 2026-12-04 11:16 UTC
+### [Show HN: I built the world's strongest classical chess engine](https://twitter.com/jackyuan35/status/2128994871952462199)
+**来源：** hnrss.org · **发布时间：** 2026-12-05 00:56 UTC
 
-Hi HN! For the past 3 months I've been building padar.ai - a collaborative product development ADE designed to cut the bottlenecks of developing products in the agentic era. I started it while working at appolica.com - a Bulgaria-based venture studio. We wanted to solve the bottlenecks that were common across the projects we were working on. After trying…
+I used AI agents to look inside Stockfish 19's neural net (weight decompositions, ablations, single-position traces), found structures the old hand-written evaluation lacks, and wrote them back into Stockfish 16's classical engine as ~6,900 table values. No net at play time. +40 Elo vs Stockfish 16 classical over 4,000 games, independently replicated. Plain…
 
-### [Show HN: Herdr Orchestrator Layout](https://github.com/skowalskidev/dark-night-herdr)
-**来源：** hnrss.org · **发布时间：** 2026-12-04 11:12 UTC
+### [Show HN: Learn Git in the Browser](https://learn-git.jrsjackson26.workers.dev/)
+**来源：** hnrss.org · **发布时间：** 2026-12-05 00:35 UTC
 
-Article URL: https://github.com/skowalskidev/dark-night-herdr Comments URL: https://news.ycombinator.com/item?id=50759268 Points: 1 # Comments: 0
+I feel like AI has enabled a ton of non-coders to start coding, and as a full-time software engineer I've found myself teaching a bunch of people some basic concepts. I've taught both coworkers professionally and friends non-professionally how to use git. I built this website to help non-coders and absolute beginners understand how git works. When teaching…
 
-### [Show HN: Maity – Control center and sandboxed runner for coding agent fleets](https://github.com/oliver-zehentleitner/maity)
-**来源：** hnrss.org · **发布时间：** 2026-12-04 11:08 UTC
+### [Show HN: Pi-tva-toolbox Session-tree tools for the Pi coding agent](https://github.com/asakin/pi-tva-toolbox)
+**来源：** hnrss.org · **发布时间：** 2026-12-05 00:26 UTC
 
-Maity is an open source software factory - a control center and sandboxed runner for coding agent fleets. You bring your own subscriptions and agents, connect them using one command and control via hierarchies, trust barriers and one central inbox. You can finally stop checking your tmux-windows. Since October 21st 2026, my own setup is running this way…
+The four tools (installable together as `pi-tva-toolbox` or individually): 1. pi-pluck - Hide matching turns, temporarilly, from the model's context window without rewriting or deleting the session file. 2. pi-fresh - Start a fresh branch at the root of the current session file instead of opening a new session. 3. pi-fork-off - Fork the current point into…
 
-### [Show HN: MultiDrive 2.0 – Disk health check, snapshots, native erase methods](https://multidrive.io/multidrive-2-0)
-**来源：** hnrss.org · **发布时间：** 2026-12-04 10:38 UTC
+### [Show HN: Edit and sign PDFs in the browser without uploading them](https://www.pdflines.com/tool/edit)
+**来源：** hnrss.org · **发布时间：** 2026-12-05 00:23 UTC
 
-Article URL: https://multidrive.io/multidrive-2-0 Comments URL: https://news.ycombinator.com/item?id=50759023 Points: 1 # Comments: 0
+Article URL: https://www.pdflines.com/tool/edit Comments URL: https://news.ycombinator.com/item?id=50768761 Points: 3 # Comments: 0
 
-### [Show HN: Flutter with Node.js with type-safe interface](https://github.com/AdityaJandu/rpc-dart)
-**来源：** hnrss.org · **发布时间：** 2026-12-04 10:26 UTC
+### [Show HN: Free Post Quantum Verification Check](https://evilpet.app/pqc)
+**来源：** hnrss.org · **发布时间：** 2026-12-05 00:11 UTC
 
-Hi guys! I've been working on this project for a while now and now the first version v1.0.0 is live and stable. What is it? End-to-end type-safe api layer for Flutter with NodeJS backend with TypeScript. Basic idea write code once in backend with all routers and procedures it converts everything that to Dart type-safe apis which can be used directly. Most…
+Article URL: https://evilpet.app/pqc Comments URL: https://news.ycombinator.com/item?id=50768658 Points: 1 # Comments: 0
 
-### [Show HN: Echo – Survive your past (free browser game)](https://play-echo.com/)
-**来源：** hnrss.org · **发布时间：** 2026-12-04 10:25 UTC
+### [Show HN: ProofExhibit – WhatsApp .zip and SMS to court/USCIS PDFs locally](https://proofexhibit.com/)
+**来源：** hnrss.org · **发布时间：** 2026-12-04 23:28 UTC
 
-Echo is a free browser arcade game where every round you survive turns your past movements into a new hazard you have to dodge. Comments URL: https://news.ycombinator.com/item?id=50758952 Points: 1 # Comments: 0
+Article URL: https://proofexhibit.com/ Comments URL: https://news.ycombinator.com/item?id=50768311 Points: 1 # Comments: 0
 
-### [Show HN: Interactive Apps in Your Markdown Notes (EtherPK)](https://blog.etherpk.com/interactive-apps-in-your-markdown-notes)
-**来源：** hnrss.org · **发布时间：** 2026-12-04 10:17 UTC
+### [Show HN: Free AI Stock Screener](https://www.quotelinks.com/screener.html)
+**来源：** hnrss.org · **发布时间：** 2026-12-04 23:00 UTC
 
-EtherPK ( https://app.etherpk.com ) keeps your notes as plain Markdown. A note can now hold client side apps, written into fenced code blocks with the app language name. This could be (for example) a calculator, a quiz, a chart, a model in 3D. It can be used in conjunction with EtherPK agent integration so that agents can write formal verification reports…
+Article URL: https://www.quotelinks.com/screener.html Comments URL: https://news.ycombinator.com/item?id=50768099 Points: 1 # Comments: 0
 
-### [Show HN: Semantic Function Diffs and Voice Chat About Your Diff](https://rex.mindmeld360.com/blog/review-pull-requests-from-your-session)
-**来源：** hnrss.org · **发布时间：** 2026-12-04 09:37 UTC
+### [Show HN: Job Hunt](https://github.com/xcarolan/jobhunt)
+**来源：** hnrss.org · **发布时间：** 2026-12-04 22:59 UTC
 
-Article URL: https://rex.mindmeld360.com/blog/review-pull-requests-from-your-session Comments URL: https://news.ycombinator.com/item?id=50758562 Points: 1 # Comments: 0
+I'm semi-retired and appalled at the situation with IT jobs (or lack of them on LinkedIn). I threw this together quickly, I wasn't going to open source, but I did and was shocked at the positive response on LinkedIn. There are awesome tools out there, but i think the key is networking for all the obvious reasons. LinkedIn just remove the export connections…
 
-### [Show HN: Oh-My-CPA – dashboard for all AI subscriptions (usage, cost, quotas)](https://github.com/WizisCool/oh-my-cpa)
-**来源：** hnrss.org · **发布时间：** 2026-12-04 09:20 UTC
+### [Show HN: Tmpmail – disposable email in one command, a TUI or a desktop app](https://github.com/qorvyx/tmpmail)
+**来源：** hnrss.org · **发布时间：** 2026-12-04 22:47 UTC
 
-Article URL: https://github.com/WizisCool/oh-my-cpa Comments URL: https://news.ycombinator.com/item?id=50758413 Points: 1 # Comments: 0
+Article URL: https://github.com/qorvyx/tmpmail Comments URL: https://news.ycombinator.com/item?id=50767983 Points: 2 # Comments: 0
 
-### [Show HN: Find or Create Quick Elf Ideas for Tonight](https://www.quickelfideas.com/)
-**来源：** hnrss.org · **发布时间：** 2026-12-04 09:10 UTC
+### [Show HN: Qocq – turn a Quint specification into kernel checked Rocq proofs](https://github.com/Mimosa-Grove/qocq)
+**来源：** hnrss.org · **发布时间：** 2026-12-04 22:43 UTC
 
-Article URL: https://www.quickelfideas.com/ Comments URL: https://news.ycombinator.com/item?id=50758336 Points: 1 # Comments: 0
+Article URL: https://github.com/Mimosa-Grove/qocq Comments URL: https://news.ycombinator.com/item?id=50767941 Points: 2 # Comments: 0
 
-### [Show HN: Rent Raspberry Pi 5 and Intel N150 systems with AI accelerators hourly](https://inferencejungle.com/)
-**来源：** hnrss.org · **发布时间：** 2026-12-04 08:58 UTC
+### [Show HN: Convert your OpenAI fine-tuning file before the Dec 15 cutoff](https://attempts.ai/openai-fine-tuning-migration/)
+**来源：** hnrss.org · **发布时间：** 2026-12-04 22:42 UTC
 
-Hi HN! I’m Sait, one of the founders of Inference Jungle. I’ve been working with single board computers for 14 years and with NPUs for the past two. New boards and accelerators come out all the time, and buying and testing them to figure out which combination works best for an on-device AI model has become expensive and time consuming. I built Inference…
+Article URL: https://attempts.ai/openai-fine-tuning-migration/ Comments URL: https://news.ycombinator.com/item?id=50767931 Points: 1 # Comments: 0
 
-### [Show HN: CarGame.Club](https://cargame.club/)
-**来源：** hnrss.org · **发布时间：** 2026-12-04 08:38 UTC
+### [Show HN: ArsGuard – open-source prompt-injection detector for AI agents](https://github.com/arsentev-ai/arsguard)
+**来源：** hnrss.org · **发布时间：** 2026-12-04 22:37 UTC
 
-Heavily inspired by Trackmania and Polytrack. Fully deterministic gameplay and replays, a live leaderboard, and a fun little engine sim for pretty decent sounding engine noise. Comments URL: https://news.ycombinator.com/item?id=50758092 Points: 2 # Comments: 0
+Article URL: https://github.com/arsentev-ai/arsguard Comments URL: https://news.ycombinator.com/item?id=50767881 Points: 1 # Comments: 0
 
 ### [Propello](https://www.producthunt.com/products/propello-2)
 **来源：** www.producthunt.com · **发布时间：** 2026-12-04 07:39 UTC
 
-Build with Claude, Codex or Gemini. Launch apps for $8/mo. Discussion | Link
+Turn Claude / Codex sub into an app builder like lovable Discussion | Link
 
 ### [Doodle 1.0 for Windows](https://www.producthunt.com/products/doodle-5)
 **来源：** www.producthunt.com · **发布时间：** 2026-12-04 06:58 UTC
@@ -192,11 +192,6 @@ The notch Windows never had. Now it talks back. Discussion | Link
 
 The Pro Finder for your Mac. Find files by describing them! Discussion | Link
 
-### [Dots for ChatGPT Plus](https://www.producthunt.com/products/dots-by-openai)
-**来源：** www.producthunt.com · **发布时间：** 2026-12-03 16:13 UTC
-
-Your always-on AI agent now available on ChatGPT Plus Discussion | Link
-
 ### [Padistry](https://www.producthunt.com/products/padistry-trackpad-haptics-gestures)
 **来源：** www.producthunt.com · **发布时间：** 2026-12-03 15:31 UTC
 
@@ -237,15 +232,25 @@ Laravel's developer experience meets the power of Go Discussion | Link
 
 Your Muse has a new home Discussion | Link
 
-### [Aera](https://www.producthunt.com/products/aera-browser)
-**来源：** www.producthunt.com · **发布时间：** 2026-12-03 03:48 UTC
-
-A team of agents, built for you, that get real work done Discussion | Link
-
 ### [独立开发变现周刊（第168期） : 预算管理，月入2万美元](https://www.ezindie.com/weekly/issue-168)
 **来源：** www.ezindie.com · **发布时间：** 2026-12-03 00:00 UTC
 
 分享独立开发产品变现相关有价值的内容，每周五发布。预算管理，月入2万美元
+
+### [Reverbot](https://www.producthunt.com/products/reverbot)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-02 20:37 UTC
+
+Voice assistant that answers in your earbuds, hands-free Discussion | Link
+
+### [Waku Agent](https://www.producthunt.com/products/waku-one)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-02 20:23 UTC
+
+Say it once on your phone, and every AI agent remembers Discussion | Link
+
+### [Chui: AI Meeting Notes](https://www.producthunt.com/products/chui-ai-meeting-notes)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-02 19:32 UTC
+
+Meeting notes, plus scripts, live help and a voice keyboard Discussion | Link
 
 ### [Rho SAFEs](https://www.producthunt.com/products/rho)
 **来源：** www.producthunt.com · **发布时间：** 2026-12-02 19:19 UTC
@@ -256,11 +261,6 @@ Send a SAFE as fast as your investor said yes Discussion | Link
 **来源：** www.producthunt.com · **发布时间：** 2026-12-02 17:19 UTC
 
 Track your website's visibility in Google AI Search Discussion | Link
-
-### [VoxFusion Command Mode](https://www.producthunt.com/products/voxfusion)
-**来源：** www.producthunt.com · **发布时间：** 2026-12-02 16:22 UTC
-
-Voice commands in any app using your local AI CLIs Discussion | Link
 
 ### [Dark Studio](https://www.producthunt.com/products/dark-studio)
 **来源：** www.producthunt.com · **发布时间：** 2026-12-02 16:13 UTC
@@ -277,15 +277,15 @@ Design and order circuit boards from ChatGPT or Claude Discussion | Link
 
 Claude Code and Codex, living in your notch Discussion | Link
 
+### [Capstacker](https://www.producthunt.com/products/capstacker)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-02 11:03 UTC
+
+Hire execs and senior talent. Pay on results. Discussion | Link
+
 ### [Invio Xero MCP Connector](https://www.producthunt.com/products/invio-xero-mcp-connector)
 **来源：** www.producthunt.com · **发布时间：** 2026-12-02 09:08 UTC
 
 Xero MCP Connector for Multi-Entity Businesses Discussion | Link
-
-### [Eevi](https://www.producthunt.com/products/eevi)
-**来源：** www.producthunt.com · **发布时间：** 2026-12-01 16:01 UTC
-
-An AI language tutor you talk with, now with Apple CarPlay Discussion | Link
 
 ### [AI Mobile Testing](https://www.producthunt.com/products/qa-tech)
 **来源：** www.producthunt.com · **发布时间：** 2026-12-01 14:45 UTC
@@ -331,8 +331,3 @@ The quickest, most organised inbox for you. Web, Mac, iOS Discussion | Link
 **来源：** www.producthunt.com · **发布时间：** 2026-11-30 09:40 UTC
 
 Spot fake exploits and hidden malware in GitHub repos Discussion | Link
-
-### [Pictory](https://www.producthunt.com/products/pictory)
-**来源：** www.producthunt.com · **发布时间：** 2026-11-27 17:12 UTC
-
-Make complete videos in Pictory, Claude, or ChatGPT Discussion | Link
