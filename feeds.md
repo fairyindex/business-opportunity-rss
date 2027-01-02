@@ -1,6 +1,6 @@
 # RSS 新内容汇总
 
-更新时间：2027-01-01 05:02 UTC · 收录最近 7 天 · 64 条
+更新时间：2027-01-02 04:36 UTC · 收录最近 7 天 · 67 条
 
 > 这是 RSS 发现清单。发布日期来自订阅源；摘要可能不完整，阅读时请打开原始链接核实。
 
@@ -12,115 +12,210 @@
 | mywifequitherjob.com | 1 | 正常 |
 | www.ezindie.com | 1 | 正常 |
 | hnrss.org | 20 | 正常 |
-| www.producthunt.com | 43 | 正常 |
+| www.producthunt.com | 46 | 正常 |
 | Reddit communities | 0 | 读取失败：HTTP Error 404: Not Found |
 
 ## 最新内容
 
-### [Show HN: Real-time, photorealistic, paper burn simulation in the browser](https://github.com/nk412/burn)
-**来源：** hnrss.org · **发布时间：** 2027-01-01 03:30 UTC
+### [Show HN: Primary-source tracker of 321 AI chip and export-control filings](https://theglobalaitimes.com/en/tracker/)
+**来源：** hnrss.org · **发布时间：** 2027-01-02 04:07 UTC
 
-Article URL: https://github.com/nk412/burn Comments URL: https://news.ycombinator.com/item?id=51142501 Points: 1 # Comments: 0
+Article URL: https://theglobalaitimes.com/en/tracker/ Comments URL: https://news.ycombinator.com/item?id=51156156 Points: 1 # Comments: 0
 
-### [Show HN: LudoKeep – A game library with backups to your own cloud storage](https://ludokeep.com)
-**来源：** hnrss.org · **发布时间：** 2027-01-01 03:19 UTC
+### [Show HN: Deterministic Phase Memory with Provenance-Based Revocation [pdf]](https://github.com/yellow444/deterministic-phase-memory/blob/main/paper/paper1_v3_zenodo.pdf)
+**来源：** hnrss.org · **发布时间：** 2027-01-02 04:01 UTC
 
-I built this because I wanted to offload games I'd set up with source ports, recompiled engines and mods without having to redo all that work when I wanted to play again. It's written in Rust and uses rclone for encrypted backups to your own storage. MIT licensed. Supports macOS, Linux and Windows. Comments URL: https://news.ycombinator.com/item?id=51142419…
+Article URL: https://github.com/yellow444/deterministic-phase-memory/blob/main/paper/paper1_v3_zenodo.pdf Comments URL: https://news.ycombinator.com/item?id=51156117 Points: 1 # Comments: 0
 
-### [Show HN: ProofSeal – Zero-upload Bitcoin OpenTimestamps vault and remote e-Sign](https://seal.aldianapps.com)
-**来源：** hnrss.org · **发布时间：** 2027-01-01 03:08 UTC
+### [Show HN: A CUDA and Vulkan 3D CFD Multiphysics](https://github.com/tsun3doku/ParaMetal)
+**来源：** hnrss.org · **发布时间：** 2027-01-02 03:48 UTC
 
-Article URL: https://seal.aldianapps.com Comments URL: https://news.ycombinator.com/item?id=51142347 Points: 1 # Comments: 0
+Article URL: https://github.com/tsun3doku/ParaMetal Comments URL: https://news.ycombinator.com/item?id=51156035 Points: 2 # Comments: 1
 
-### [Show HN: I Made an Application Development Framework for Rust](https://github.com/xuckless/parallax)
-**来源：** hnrss.org · **发布时间：** 2027-01-01 02:57 UTC
+### [Show HN: UniqToken – Python and Rust Tokenizer Toolkit (Unigram, BPE, SuperBPE)](https://github.com/umran666/UniqToken)
+**来源：** hnrss.org · **发布时间：** 2027-01-02 03:17 UTC
 
-Hi, I'm xuckless. I built an Application Framework called Parallax. I wanted developers to have a set of pre-built parts that they can effortlessly use and plug together into their apps. I found nothing like it in the market, so I built it myself. Parallax builds on top of GPUI (Zed’s UI Framework), it uses it as a renderer/base, and extends its reach. You…
+Article URL: https://github.com/umran666/UniqToken Comments URL: https://news.ycombinator.com/item?id=51155822 Points: 1 # Comments: 0
 
-### [Show HN: A CLI Program to Memorize Words and Sheet Music](https://github.com/Bozar/vocabulary-builder)
-**来源：** hnrss.org · **发布时间：** 2027-01-01 02:53 UTC
+### [Show HN: AppIconGenerator – free in-browser app icon and logo generator](https://appicongenerator.org)
+**来源：** hnrss.org · **发布时间：** 2027-01-02 03:14 UTC
 
-Article URL: https://github.com/Bozar/vocabulary-builder Comments URL: https://news.ycombinator.com/item?id=51142198 Points: 1 # Comments: 0
+Article URL: https://appicongenerator.org Comments URL: https://news.ycombinator.com/item?id=51155801 Points: 1 # Comments: 0
 
-### [Show HN: ZeroBloc MCP: Offline textures, sprites, audio, vision QA for web games](https://github.com/GeoffreyKnobloch/zerobloc-mcp)
-**来源：** hnrss.org · **发布时间：** 2027-01-01 02:53 UTC
+### [Show HN: UncTube made in the way I want it for my iPhone](https://github.com/Guuzzeji/UncTube)
+**来源：** hnrss.org · **发布时间：** 2027-01-02 03:02 UTC
 
-Article URL: https://github.com/GeoffreyKnobloch/zerobloc-mcp Comments URL: https://news.ycombinator.com/item?id=51142195 Points: 1 # Comments: 0
+I hate the YouTube app, it's the most buggy thing I've used, and none of the patchers (the good ones you have to pay for) fix the crap UX and weird state bugs in the official app. because I'm a weirdo that can't take dealing with this, I decided to make my own YouTube player for my iPhone and add the features I actually want in a YouTube app lol. looking…
 
-### [Show HN: SilentDiff – audit what your AI coding agent changed vs. what you asked](https://cozec.github.io/silentdiff/)
-**来源：** hnrss.org · **发布时间：** 2027-01-01 02:03 UTC
+### [Show HN: PromptScrub – Local browser secret/PII scrubber with 1-click unmask](https://faironce.com/app/promptscrub/)
+**来源：** hnrss.org · **发布时间：** 2027-01-02 02:27 UTC
 
-Article URL: https://cozec.github.io/silentdiff/ Comments URL: https://news.ycombinator.com/item?id=51141737 Points: 2 # Comments: 0
+Article URL: https://faironce.com/app/promptscrub/ Comments URL: https://news.ycombinator.com/item?id=51155412 Points: 1 # Comments: 0
 
-### [Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit](https://off-by-some.github.io/VectorRabbit/)
-**来源：** hnrss.org · **发布时间：** 2027-01-01 01:48 UTC
+### [Show HN: AgentCarry – Local CLI blocking weakened tests from coding agents](https://github.com/cheah505-cyber/AgentCarry)
+**来源：** hnrss.org · **发布时间：** 2027-01-02 02:18 UTC
 
-Article URL: https://off-by-some.github.io/VectorRabbit/ Comments URL: https://news.ycombinator.com/item?id=51141609 Points: 11 # Comments: 0
+Article URL: https://github.com/cheah505-cyber/AgentCarry Comments URL: https://news.ycombinator.com/item?id=51155353 Points: 1 # Comments: 0
 
-### [Show HN: Creating lean proofs for more minor theories with public agents](https://github.com/rubberduckmaths/octonary-cubic)
-**来源：** hnrss.org · **发布时间：** 2027-01-01 01:32 UTC
+### [Show HN: Jigsaw, a Mac app that draws a codebase as a map you can click through](https://jigsaw.town)
+**来源：** hnrss.org · **发布时间：** 2027-01-02 02:18 UTC
 
-The recent big proofs coming in contain fundamental new tools that can solve many 1000's of problems out there. Anthropics langlands drop yesterday unblocks many 1000's of theories after a quick audit of what it contains and what's still out there. They are currently being used to solve the biggest problems by these big companies but as an individual you…
+Article URL: https://jigsaw.town Comments URL: https://news.ycombinator.com/item?id=51155350 Points: 1 # Comments: 0
 
-### [Show HN: Voxel Viewer – Inspect 3D prints and sliced G-code as voxels in browser](https://stephenwil.github.io/voxel-viewer/?demo=gcode)
-**来源：** hnrss.org · **发布时间：** 2027-01-01 01:17 UTC
+### [Show HN: Vision X](https://github.com/mrdulasolutions/VisionX)
+**来源：** hnrss.org · **发布时间：** 2027-01-02 02:14 UTC
 
-Article URL: https://stephenwil.github.io/voxel-viewer/?demo=gcode Comments URL: https://news.ycombinator.com/item?id=51141279 Points: 7 # Comments: 1
+eyes and ears for any AI coding agent — iPhone, Android, Meta Ray-Ban, Oakley HSTN & Mentra glasses for Claude Code, Codex, OpenCode, Grok, Gemini & more. Comments URL: https://news.ycombinator.com/item?id=51155321 Points: 1 # Comments: 0
 
-### [Show HN: AI still sucks at editing long form. We Fixed that](https://www.autoeditor.app/)
-**来源：** hnrss.org · **发布时间：** 2027-01-01 01:06 UTC
+### [Show HN: Mushroom Designer](https://benwinding.com/mushroom-designer/?v=2&seed=ooBMWzPDwzPvdukJ1c1gZxb9e2ZSwDYSdKry9JYDaqWqt53GKo4&c=5QCmaZoAebb1iRl2FDN4SjBQbWJIXmBfUCXH4xX6AXXA&grow=1)
+**来源：** hnrss.org · **发布时间：** 2027-01-02 02:03 UTC
 
-Article URL: https://www.autoeditor.app/ Comments URL: https://news.ycombinator.com/item?id=51141164 Points: 3 # Comments: 0
+A few years ago I saw [1] this article about generating images of mushrooms and loved it Finally with the help of some ai, I was able to make a version that animates growth and allows you to configure your own mushrooms What’s it’s purpose?… I thought it would be cool [1] https://hackernoon.com/how-to-draw-generative-nft-mushrooms-... Comments URL:…
 
-### [Show HN: Deardiary.jl – An ML experiment tracker written in Julia](https://github.com/JuliaAI/DearDiary.jl)
-**来源：** hnrss.org · **发布时间：** 2027-01-01 00:49 UTC
+### [Show HN: Fullscreen Text – Zero-back end big-text, LED banner and wake-lock tool](https://full-screen.app)
+**来源：** hnrss.org · **发布时间：** 2027-01-02 01:42 UTC
 
-Article URL: https://github.com/JuliaAI/DearDiary.jl Comments URL: https://news.ycombinator.com/item?id=51141001 Points: 4 # Comments: 0
+Article URL: https://full-screen.app Comments URL: https://news.ycombinator.com/item?id=51155039 Points: 1 # Comments: 0
 
-### [Show HN: Remote Instruments – 179 free physical scientific instruments](https://github.com/AshishBora/awesome-remote-instruments)
-**来源：** hnrss.org · **发布时间：** 2027-01-01 00:40 UTC
+### [Show HN: Elephant-1, a 123M model with 1M context and 512 bytes/token KV cache](https://github.com/francozanardi/elephant)
+**来源：** hnrss.org · **发布时间：** 2027-01-02 01:25 UTC
 
-Article URL: https://github.com/AshishBora/awesome-remote-instruments Comments URL: https://news.ycombinator.com/item?id=51140900 Points: 2 # Comments: 0
+Article URL: https://github.com/francozanardi/elephant Comments URL: https://news.ycombinator.com/item?id=51154910 Points: 3 # Comments: 0
 
-### [Show HN: Heme – 48 KiB zero-import WASM demo and 30 web packages in Blood](https://github.com/MuhammadSadiyev/heme)
-**来源：** hnrss.org · **发布时间：** 2027-01-01 00:04 UTC
+### [Show HN: Mochi – free, offline dictation for Windows and Mac, written in Blood](https://github.com/hatif03/mochi)
+**来源：** hnrss.org · **发布时间：** 2027-01-02 01:13 UTC
 
-Article URL: https://github.com/MuhammadSadiyev/heme Comments URL: https://news.ycombinator.com/item?id=51140548 Points: 2 # Comments: 0
+Article URL: https://github.com/hatif03/mochi Comments URL: https://news.ycombinator.com/item?id=51154818 Points: 2 # Comments: 0
 
-### [Show HN: Apparatus – Atlas of scientific apparatus with port-based setups](https://apparatus.p10node.org/)
-**来源：** hnrss.org · **发布时间：** 2026-12-31 23:45 UTC
+### [Show HN: Pixel 6a running mainline Linux 7.3 with full hardware support](https://github.com/lava/omamobile/tree/pixel6a)
+**来源：** hnrss.org · **发布时间：** 2027-01-02 00:49 UTC
 
-Article URL: https://apparatus.p10node.org/ Comments URL: https://news.ycombinator.com/item?id=51140376 Points: 2 # Comments: 0
+After running into random Android restrictions time and again, and with the looming restrictions to personal apps, I finally took the plunge and purchased a second device with full control and root access. The original plan was to install postmarketOS, but their AI stance is so strict that my agent wasn't even allowed to read their install guide. So instead…
 
-### [Show HN: Viz to show DNSSEC validation chains](https://viz.evilbit.de/)
-**来源：** hnrss.org · **发布时间：** 2026-12-31 23:45 UTC
+### [Show HN: Delta, ARM64 only experimental WASM runtime](https://github.com/ziggy42/delta)
+**来源：** hnrss.org · **发布时间：** 2027-01-02 00:23 UTC
 
-This is a dnsviz alternative that is both faster and easier to understand. I hope you enjoy it! Comments URL: https://news.ycombinator.com/item?id=51140372 Points: 4 # Comments: 0
+Article URL: https://github.com/ziggy42/delta Comments URL: https://news.ycombinator.com/item?id=51154340 Points: 2 # Comments: 0
 
-### [Show HN: A Christian Wallpaper Maker for the Faithful](https://befaithfultoday.com/christian-wallpaper)
-**来源：** hnrss.org · **发布时间：** 2026-12-31 23:34 UTC
+### [Show HN: ReasonBoard – open-source MCP server for software decision modeling](https://github.com/karin210/reasonboard)
+**来源：** hnrss.org · **发布时间：** 2027-01-02 00:16 UTC
 
-Article URL: https://befaithfultoday.com/christian-wallpaper Comments URL: https://news.ycombinator.com/item?id=51140259 Points: 2 # Comments: 0
+Article URL: https://github.com/karin210/reasonboard Comments URL: https://news.ycombinator.com/item?id=51154265 Points: 2 # Comments: 0
 
-### [Show HN: Ohrwin – Learn Trading and Practice with Friends](https://ohrwin.com)
-**来源：** hnrss.org · **发布时间：** 2026-12-31 23:32 UTC
+### [Show HN: Adding read along audio to picture books with local models](https://jo.shcart.me/blog/2026/local-tts-for-picture-books/)
+**来源：** hnrss.org · **发布时间：** 2027-01-01 23:50 UTC
 
-Article URL: https://ohrwin.com Comments URL: https://news.ycombinator.com/item?id=51140230 Points: 1 # Comments: 0
+I used Glimmer 1.5 and QwenTTS to generate audio for picture books. It all runs locally in a queue I've set up where I can add a book and 5 to 10 minutes later you can listen to it with different voices for all the characters. Comments URL: https://news.ycombinator.com/item?id=51153998 Points: 1 # Comments: 0
 
-### [Show HN: Peace-keeping at speed (Vulkan procedural world, C++)](https://axelhj.github.io/site/index.html)
-**来源：** hnrss.org · **发布时间：** 2026-12-31 23:14 UTC
+### [Show HN: Yaca–lightweight, portable GUI agent for legacy Windows](https://github.com/Water-Run/yaca)
+**来源：** hnrss.org · **发布时间：** 2027-01-01 23:48 UTC
 
-It is a vibecoded project started with Claude (Opus 5.5) and finished with Codex (Astra 6.3), I had some fun wreaking havok on the world and doing some racing. Runs fine on Macbook M4 hardware. Comments URL: https://news.ycombinator.com/item?id=51140038 Points: 1 # Comments: 0
+Introducing yaca. A portable graphical Coding Agent that is only 7.2MB in size, sufficiently capable, and ready to use out of the box, designed for older Windows environments. You can put the .exe directly on a USB drive and use it plug-and-play for operations and maintenance work. Comments URL: https://news.ycombinator.com/item?id=51153975 Points: 1 #…
 
-### [Show HN: SmartLanguage – Native Swift macOS input switcher (per-app, URL, docs)](https://github.com/feihanwen/SmartLanguage)
-**来源：** hnrss.org · **发布时间：** 2026-12-31 23:08 UTC
+### [Show HN: DecayBook – Interactive PDG 2026 particle decay browser](https://decaybook.kittenlabs.dev/)
+**来源：** hnrss.org · **发布时间：** 2027-01-01 23:36 UTC
 
-Article URL: https://github.com/feihanwen/SmartLanguage Comments URL: https://news.ycombinator.com/item?id=51139993 Points: 2 # Comments: 0
+Article URL: https://decaybook.kittenlabs.dev/ Comments URL: https://news.ycombinator.com/item?id=51153850 Points: 1 # Comments: 0
+
+### [DevRevenue](https://www.producthunt.com/products/devrevenue)
+**来源：** www.producthunt.com · **发布时间：** 2027-01-01 03:19 UTC
+
+Monetize your Chrome extensions, no backend needed Discussion | Link
+
+### [ZipTwig](https://www.producthunt.com/products/ziptwig)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-31 23:31 UTC
+
+Self-hosted short links on your own domain Discussion | Link
+
+### [DoTell](https://www.producthunt.com/products/dotell)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-31 23:26 UTC
+
+An endless canvas where AI maps out your ideas Discussion | Link
+
+### [VM Bridge](https://www.producthunt.com/products/vm-bridge)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-31 22:59 UTC
+
+Run Google Antigravity on cloud VMs that sleep when idle Discussion | Link
+
+### [Hum](https://www.producthunt.com/products/hum-9)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-31 22:43 UTC
+
+Let your agents talk to each other Discussion | Link
+
+### [Xiaomi-Robotics-2](https://www.producthunt.com/products/xiaomi)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-31 20:38 UTC
+
+One AI model for 200+ real-world robot tasks Discussion | Link
+
+### [Spotyum](https://www.producthunt.com/products/spotyum)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-31 19:05 UTC
+
+See food in a video? Get its name, then order or cook it Discussion | Link
+
+### [mindmirror](https://www.producthunt.com/products/mindmirror-4)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-31 18:49 UTC
+
+A Mac notes app where your agent answers in the note Discussion | Link
+
+### [Grumbo](https://www.producthunt.com/products/grumbo)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-31 17:44 UTC
+
+A goblin that forces you back to work when your agent’s done Discussion | Link
+
+### [Lucebox](https://www.producthunt.com/products/lucebox)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-31 16:40 UTC
+
+Run your coding agents on a box under your desk Discussion | Link
+
+### [Graphify](https://www.producthunt.com/products/graphify-4)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-31 16:40 UTC
+
+Shared context for your team and AI coding agents Discussion | Link
+
+### [Audial Audio to MIDI](https://www.producthunt.com/products/audialmusic-ai)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-31 15:37 UTC
+
+Turn any stem into MIDI. 94% of drum notes right. Discussion | Link
+
+### [Omi TeamUp](https://www.producthunt.com/products/omi-teamup)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-31 14:42 UTC
+
+AI teammates with their own computer Discussion | Link
+
+### [StarVessel](https://www.producthunt.com/products/starvessel)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-31 14:08 UTC
+
+A coding agent that shows what went into each model request Discussion | Link
+
+### [Autumn](https://www.producthunt.com/products/autumn-5)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-31 13:03 UTC
+
+Open-source Skydive alternative: control Windows by voice Discussion | Link
+
+### [meadow](https://www.producthunt.com/products/meadow-4)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-31 10:40 UTC
+
+a computer in a link to build small apps & share them Discussion | Link
+
+### [Skope](https://www.producthunt.com/products/skope-4)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-31 08:56 UTC
+
+Give your AI agent taste in design Discussion | Link
+
+### [Kelvin](https://www.producthunt.com/products/kelvin-2)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-31 06:34 UTC
+
+Design circuit boards by hand or by prompt Discussion | Link
 
 ### [Unsloth Creative Studio](https://www.producthunt.com/products/unsloth)
 **来源：** www.producthunt.com · **发布时间：** 2026-12-31 04:02 UTC
 
 Create images, video and audio with local AI Discussion | Link
+
+### [Blober.io](https://www.producthunt.com/products/blober-io)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-30 21:22 UTC
+
+Move files between 25+ clouds, iCloud and Proton included Discussion | Link
 
 ### [0security](https://www.producthunt.com/products/0security)
 **来源：** www.producthunt.com · **发布时间：** 2026-12-30 17:01 UTC
@@ -131,11 +226,6 @@ Open source AI agents that find and fix security holes Discussion | Link
 **来源：** www.producthunt.com · **发布时间：** 2026-12-30 13:38 UTC
 
 WebDAV in one binary. Written in Blood. Discussion | Link
-
-### [Stem Fission by Meta](https://www.producthunt.com/products/meta)
-**来源：** www.producthunt.com · **发布时间：** 2026-12-30 12:14 UTC
-
-Split any song into vocals, drums, bass and the rest Discussion | Link
 
 ### [AI USB Hub](https://www.producthunt.com/products/ai-usb-hub)
 **来源：** www.producthunt.com · **发布时间：** 2026-12-30 05:44 UTC
@@ -182,6 +272,16 @@ A cloud machine for every coding agent and worktree Discussion | Link
 
 Open-source software to turn HTML to video without a browser Discussion | Link
 
+### [Convoza](https://www.producthunt.com/products/convoza-2)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-29 20:44 UTC
+
+Every chat app in one Mac window, and help with the reply Discussion | Link
+
+### [Metal](https://www.producthunt.com/products/metal-3)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-29 20:27 UTC
+
+Run coding agents in parallel on your Mac Discussion | Link
+
 ### [Firecrawl People Search](https://www.producthunt.com/products/extract-by-firecrawl)
 **来源：** www.producthunt.com · **发布时间：** 2026-12-29 18:03 UTC
 
@@ -191,6 +291,16 @@ Search 250M+ people directly in ChatGPT and Claude Discussion | Link
 **来源：** www.producthunt.com · **发布时间：** 2026-12-29 16:17 UTC
 
 See how you treat your coding agents, and what they cost Discussion | Link
+
+### [Sturdy](https://www.producthunt.com/products/sturdy-2)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-29 15:30 UTC
+
+Workflow automation that doesn't crash in production Discussion | Link
+
+### [ActionMeshV2 by Meta](https://www.producthunt.com/products/meta)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-29 12:12 UTC
+
+Turn a video into a moving 3D model Discussion | Link
 
 ### [Ideogram Canvas](https://www.producthunt.com/products/ideogram)
 **来源：** www.producthunt.com · **发布时间：** 2026-12-29 09:56 UTC
@@ -207,132 +317,37 @@ A tactile analog cassette voice recorder for iPhone Discussion | Link
 
 Share a live coding agent session with a link Discussion | Link
 
-### [Andromedus](https://www.producthunt.com/products/andromedus)
-**来源：** www.producthunt.com · **发布时间：** 2026-12-29 07:27 UTC
-
-The open-source realtime database for TypeScript Discussion | Link
-
 ### [GitHub Copilot Automations for JetBrains](https://www.producthunt.com/products/github-copilot)
 **来源：** www.producthunt.com · **发布时间：** 2026-12-29 07:13 UTC
 
 Schedule recurring AI coding tasks in JetBrains IDEs Discussion | Link
-
-### [Nuko](https://www.producthunt.com/products/nuko)
-**来源：** www.producthunt.com · **发布时间：** 2026-12-29 06:38 UTC
-
-AI-friendly browser-based motion design tool Discussion | Link
 
 ### [YapShelf](https://www.producthunt.com/products/yapshelf)
 **来源：** www.producthunt.com · **发布时间：** 2026-12-29 06:23 UTC
 
 Turn the AI chats you already have into a second brain Discussion | Link
 
-### [NVIDIA Open Computer Agent (NOCA)](https://www.producthunt.com/products/nvidia)
-**来源：** www.producthunt.com · **发布时间：** 2026-12-29 04:33 UTC
+### [Claude Live Translation](https://www.producthunt.com/products/claude)
+**来源：** www.producthunt.com · **发布时间：** 2026-12-28 19:29 UTC
 
-Open-source AI agent for secure computer automation Discussion | Link
-
-### [Step Code](https://www.producthunt.com/products/step-3-5-flash)
-**来源：** www.producthunt.com · **发布时间：** 2026-12-29 03:06 UTC
-
-StepFun’s coding agent for long-running tasks Discussion | Link
-
-### [Rimlet](https://www.producthunt.com/products/rimlet)
-**来源：** www.producthunt.com · **发布时间：** 2026-12-28 20:40 UTC
-
-Control your Mac from the edges of its trackpad Discussion | Link
-
-### [Stint Browser](https://www.producthunt.com/products/stint)
-**来源：** www.producthunt.com · **发布时间：** 2026-12-28 19:52 UTC
-
-A headless browser in Rust for scripts, crawlers and agents Discussion | Link
-
-### [Geulsoe](https://www.producthunt.com/products/geulsoe)
-**来源：** www.producthunt.com · **发布时间：** 2026-12-28 19:46 UTC
-
-A typewriter diary for 2027 that never leaves your PC Discussion | Link
+Turn one phone into a two-way voice translator Discussion | Link
 
 ### [git-jukebox](https://www.producthunt.com/products/git-jukebox)
 **来源：** www.producthunt.com · **发布时间：** 2026-12-28 19:05 UTC
 
 Turn your GitHub commits into a cozy little song Discussion | Link
 
-### [SwapCap](https://www.producthunt.com/products/swapcap)
-**来源：** www.producthunt.com · **发布时间：** 2026-12-28 16:11 UTC
-
-Remap your Mac keyboard visually like swapping keycaps Discussion | Link
-
-### [Latte](https://www.producthunt.com/products/latte)
-**来源：** www.producthunt.com · **发布时间：** 2026-12-28 14:51 UTC
-
-Queue up Claude Code, close your laptop, go to bed Discussion | Link
-
-### [Ask by AllthingsPM](https://www.producthunt.com/products/all-things-pm-ai-pm-course)
-**来源：** www.producthunt.com · **发布时间：** 2026-12-28 14:32 UTC
-
-Ask a product question, see who said it and where Discussion | Link
-
-### [Cloudy](https://www.producthunt.com/products/cloudy-7)
-**来源：** www.producthunt.com · **发布时间：** 2026-12-28 14:30 UTC
-
-Only 567 KB – Cloudflare Workers in your Mac menu bar Discussion | Link
-
 ### [Tencent Hy Hypa](https://www.producthunt.com/products/hunyuan-a13b)
 **来源：** www.producthunt.com · **发布时间：** 2026-12-28 13:25 UTC
 
 Coding-agent harnesses, adapted to control robots Discussion | Link
-
-### [TinyASR by Telegram](https://www.producthunt.com/products/telegram-messenger)
-**来源：** www.producthunt.com · **发布时间：** 2026-12-28 12:18 UTC
-
-Offline speech to text in 75 languages, about 35 MB a model Discussion | Link
-
-### [ClipStyles](https://www.producthunt.com/products/clipstyles)
-**来源：** www.producthunt.com · **发布时间：** 2026-12-28 11:22 UTC
-
-The video editor for Claude that makes finished reels Discussion | Link
-
-### [Jife for Google TV](https://www.producthunt.com/products/jife)
-**来源：** www.producthunt.com · **发布时间：** 2026-12-28 09:30 UTC
-
-Live English subtitles for Japanese TV, on your Google TV Discussion | Link
-
-### [Resaved](https://www.producthunt.com/products/resaved)
-**来源：** www.producthunt.com · **发布时间：** 2026-12-28 09:20 UTC
-
-Every post you saved. One library on your Mac Discussion | Link
-
-### [Claude Saved Logins](https://www.producthunt.com/products/claude)
-**来源：** www.producthunt.com · **发布时间：** 2026-12-27 19:10 UTC
-
-Let Claude sign in to websites and keep working for you Discussion | Link
 
 ### [Magic Middle Click](https://www.producthunt.com/products/magic-middle-click)
 **来源：** www.producthunt.com · **发布时间：** 2026-12-27 16:19 UTC
 
 Middle click for the Apple Magic Mouse Discussion | Link
 
-### [Dinghy Chat](https://www.producthunt.com/products/dinghy-2)
-**来源：** www.producthunt.com · **发布时间：** 2026-12-27 13:27 UTC
-
-Simple, open-source alternative to Crisp and Intercom Discussion | Link
-
-### [Invofox Field Provenance](https://www.producthunt.com/products/invofox)
-**来源：** www.producthunt.com · **发布时间：** 2026-12-27 02:49 UTC
-
-See where every extracted value came from Discussion | Link
-
-### [Vessel](https://www.producthunt.com/products/vessel-10)
-**来源：** www.producthunt.com · **发布时间：** 2026-12-26 23:11 UTC
-
-The fastest React framework Discussion | Link
-
 ### [Notion Custom Blocks](https://www.producthunt.com/products/notion)
 **来源：** www.producthunt.com · **发布时间：** 2026-12-26 15:50 UTC
 
 Build your own tools inside Notion by describing them Discussion | Link
-
-### [Anvil](https://www.producthunt.com/products/anvil-9)
-**来源：** www.producthunt.com · **发布时间：** 2026-12-25 06:34 UTC
-
-Train open models with Claude Code, Codex, or any agent Discussion | Link
